@@ -54,3 +54,19 @@ Los datos se descargan automáticamente en la primera celda.
 
 &#x20;   .gitignore      Archivos excluidos del control de versiones
 
+\## Historial de la Fase 1
+
+
+
+b3b9a56 (HEAD -> main) feat: analisis exploratorio con tres visualizaciones
+
+38304dc feat: limpieza de valores invalidos y duplicados
+
+8c64426 feat: inspeccion inicial del dataset
+
+5564744 feat: cargar dataset cardiovascular desde UCI
+
+7dcaf5d chore: agregar notebook principal del pipeline
+
+1705986 chore: inicializar estructura del proyecto
+
