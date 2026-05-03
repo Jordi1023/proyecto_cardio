@@ -70,3 +70,6 @@ b3b9a56 (HEAD -> main) feat: analisis exploratorio con tres visualizaciones
 
 1705986 chore: inicializar estructura del proyecto
 
+
+## Resultado clave
+El 45.9% de los pacientes del dataset presenta enfermedad cardíaca.
