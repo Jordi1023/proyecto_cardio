@@ -82,20 +82,14 @@ El 45.9% de los pacientes del dataset presenta enfermedad cardíaca.
 
 
 
-En la Fase 2 se usó `git reset HEAD\~1` para deshacer un commit
-
+En la Fase 2 se usó `git reset HEAD~1` para deshacer un commit
 cuyo mensaje no era descriptivo ("cambios"). Los archivos
-
 modificados se conservaron y se volvieron a commitear con
-
 un mensaje que explica claramente qué cambió y por qué.
 
-- Rama estadisticas: resumen por grupo de edad agregado.
-
 Esta práctica es útil antes de hacer push al remoto, cuando
-
 aún es posible reescribir el historial local sin afectar
-
 a otros colaboradores.
 
 - Rama visualizaciones: boxplot de colesterol agregado.
+- Rama estadisticas: resumen por grupo de edad agregado.
