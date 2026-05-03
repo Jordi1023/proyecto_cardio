@@ -90,7 +90,7 @@ modificados se conservaron y se volvieron a commitear con
 
 un mensaje que explica claramente qué cambió y por qué.
 
-
+- Rama estadisticas: resumen por grupo de edad agregado.
 
 Esta práctica es útil antes de hacer push al remoto, cuando
 
