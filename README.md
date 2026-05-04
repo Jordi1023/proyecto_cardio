@@ -1,6 +1,4 @@
-\# Pipeline de Análisis — Heart Disease Dataset
-
-
+# **Pipeline de Análisis — Heart Disease Dataset**
 
 Análisis exploratorio del dataset cardiovascular de la UCI.
 
@@ -10,9 +8,7 @@ para explorar patrones asociados a enfermedades cardíacas.
 
 
 
-\## Autor
-
-
+# **Autor**
 
 Jordi Tapahuasco
 
@@ -22,7 +18,7 @@ Curso 1: Git \& GitHub para Data Science
 
 
 
-\## Instalación
+# **Instalación**
 
 
 
@@ -30,7 +26,7 @@ pip install ucimlrepo pandas matplotlib seaborn
 
 
 
-\## Ejecución
+# **Ejecución**
 
 
 
@@ -40,7 +36,7 @@ Los datos se descargan automáticamente en la primera celda.
 
 
 
-\## Estructura del proyecto
+# **Estructura del proyecto**
 
 
 
@@ -54,7 +50,7 @@ Los datos se descargan automáticamente en la primera celda.
 
 &#x20;   .gitignore      Archivos excluidos del control de versiones
 
-\## Historial de la Fase 1
+# **Historial de la Fase 1**
 
 
 
